@@ -7,15 +7,15 @@
   <img src="/assets/profile.jpg" alt="Profile image of Chiwan Park" />
   <div class="text">
     <h1>Chiwan Park</h1>
-    <p>Machine Learning Engineer @ NAVER Cloud</p>
+    <p>Machine Learning Engineer @ NAVER CLOUD</p>
   </div>
 </div>
 ++++
 
 [.biography]
 == Biography
-I am a machine learning engineer in the Hyperscale AI Model Team at link:https://navercloudcorp.com[NAVER Cloud], working on large language models, with a focus on agentic coding, instruction following, and reasoning.
-Prior to NAVER Cloud, I worked as an applied machine learning engineer at link:https://www.kakaocorp.com[Kakao] (2018-2025).
+I am a machine learning engineer in the Hyperscale AI Model Team at link:https://navercloudcorp.com[NAVER CLOUD], working on large language models, with a focus on agentic coding, instruction following, and reasoning.
+Prior to NAVER CLOUD, I worked as an applied machine learning engineer at link:https://www.kakaocorp.com[Kakao] (2018-2025).
 I hold an M.Sc. in Computer Science and Engineering from Seoul National University, where I researched large-scale graph processing using distributed systems under link:https://datalab.snu.ac.kr/~ukang/[Prof. U Kang].
 For a comprehensive overview of my research and achievements, please see my full link:https://tinyurl.com/chiwanpark-cv[Curriculum Vitae].
 
@@ -26,7 +26,7 @@ My personal projects are available on link:https://github.com/chiwanpark[my GitH
 
 == News
 * **Jan. 27, 2026** - Our paper "OrchestrationBench: LLM-Driven Agentic Planning and Tool Use in Multi-Domain Scenarios" was accepted to link:https://iclr.cc/Conferences/2026[ICLR 2026].
-* **Dec. 22, 2025** - I joined NAVER Cloud as a Machine Learning Engineer.
+* **Dec. 22, 2025** - I joined NAVER CLOUD as a Machine Learning Engineer.
 * **Oct. 18, 2025** - A blog post about per-tensor LLM quantization with TensorRT-LLM was published on the link:https://developer.nvidia.com/ko-kr/blog/nvidia-quantization-technology-and-tensorrt-llmbased-service-optimization/[NVIDIA Technical Blog (in Korean)].
 * **May 9, 2025** - Our paper "A Practical Approach for Building Production-Grade Conversational Agents with Workflow Graphs" was accepted to link:https://2025.aclweb.org/[ACL 2025 (Industry Track)].
 * **Dec. 5, 2024** - I was mentioned in a link:https://www.linkedin.com/blog/engineering/open-source/liger-kernel-open-source-ecosystem-for-efficient-llm-training[LinkedIn blog post] about my contributions to Liger Kernel, a GPU kernel library that enhances the training efficiency of LLMs.
@@ -70,7 +70,7 @@ Journal of KIISE (Vol. 43, 2016, Korean domestic journal) [link:https://datalab.
 
 [.experience]
 == Experience
-+++NAVER Cloud Hyperscale AI Model Team (Dec. 2025 - Present)+++::
++++NAVER CLOUD Hyperscale AI Model Team (Dec. 2025 - Present)+++::
 I contribute to the next generation of link:https://clova.ai/en/hyperclova[HyperCLOVA X], a top-tier Korean large language model developed by Team NAVER. My work focuses on developing various reinforcement learning environments for software development tasks, including web frontend, terminal use, and long-running coding tasks.
 
 +++Kakao AI Alignment Unit (Apr. 2024 - Dec. 2025)+++::
